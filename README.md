@@ -1,55 +1,28 @@
-<div align="center">
- <img src="https://media.giphy.com/media/xT9IgG50Fb7Mi0prBC/giphy.gif" width="300" alt="Deployment Success Gif" /> 
-</div>
+## Backend Developer
 
-<h1 align="center">
-  Привет!<br>Я Ульяна — backend-разработчик
-</h1>
+Backend Engineer specializing in microservices architecture and AI-driven solutions (RAG). Focused on developing maintainable code, orchestrating data flow in distributed systems, and ensuring comprehensive service observability.
 
-<div align="center">
-
-[![committers.top badge](https://user-badge.committers.top/belarus/darkgooddack.svg)](https://user-badge.committers.top/belarus/darkgooddack)
-
-</div>
-
-## О себе
-
-- Разрабатываю микросервисы и работаю с облачной инфраструктурой.
-- Создаю системы для автоматизации и обработки данных с интеграцией внешних сервисов.
-- Работаю с базами данных, очередями, контейнеризацией и CI/CD.
-- Документирую API, настраиваю автоматизацию, мониторинг и тестирование.
-
-## Основной стек
-
-<p align="center">
-  <img height="70" src="https://skillicons.dev/icons?i=python,go,django,fastapi,flask" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,kafka,kubernetes,docker,githubactions,azure&theme=dark" height="35" />
 </p>
 
-<p align="center">
-  <img height="70" src="https://skillicons.dev/icons?i=kafka,rabbitmq,postgres,mongodb,redis" />
-</p>
+### Technical Stack
 
-<p align="center">
-  <img height="70" src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git,linux" />
-</p>
+**Languages & Frameworks**
+* **Core:** Python, FastAPI, Django, Asyncio, Go (in progress).
+* **Libraries:** SQLAlchemy, Alembic, Celery, Pydantic, Aiohttp.
 
-<p align="center">
-  <img height="70" src="https://skillicons.dev/icons?i=prometheus,grafana,react,vue,javascript" />
-</p>
+**Data & AI Engineering**
+* **Databases:** PostgreSQL, MongoDB, Redis, ElasticSearch.
+* **AI Stack:** PydanticAI, ChromaDB, Milvus, Langchain, OpenRouter.
 
-
-
-
-## В настоящее время
-- **Разрабатываю RAG-систему с LLM и OpenAI:** сбор и обработка документов, их векторизация через LangChain и ChromaDB, построение точных ответов на запросы. Использую Python, FastAPI и Docker для масштабируемости и отказоустойчивости.
-- **Создаю AI-продукт для оценки резюме и подбора кандидатов:** автоматическое ранжирование кандидатов через LLM, full-text поиск на ElasticSearch, хранение медиа в S3, авторизация через Google OAuth.
-- **Изучаю Go, Kubernetes и облачные решения:** разработка высоконагруженных распределённых систем, оптимизация производительности, управление инфраструктурой через манифесты Kubernetes и облачные сервисы для масштабируемости и надёжности.
+**Infrastructure & Observability**
+* **DevOps:** Kubernetes, Docker, Docker Compose, GitHub Actions.
+* **Monitoring:** Logfire, Grafana, Prometheus, Slack API.
 
 
-<div align="center">
+### Current Focus
+Deepening my knowledge of the **Microsoft Azure** ecosystem, specifically focusing on **Azure SQL** for database management and **Blob Storage** for scalable data storage.
+
  
 [![All Stats](https://github-readme-stats-axpwmfcg3.vercel.app/api?username=darkgooddack&show_icons=true&include_all_commits=true&count_private=true&hide=contribs&theme=default)](https://github.com/darkgooddack/github-readme-stats)
- 
-[![Top Langs](https://github-readme-stats-axpwmfcg3.vercel.app/api/top-langs/?username=darkgooddack&layout=compact&theme=default)](https://github.com/darkgooddack/github-readme-stats)
-
-</div>
