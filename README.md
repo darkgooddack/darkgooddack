@@ -25,4 +25,4 @@ Backend Engineer specializing in microservices architecture and AI-driven soluti
 Deepening my knowledge of the **Microsoft Azure** ecosystem, specifically focusing on **Azure SQL** for database management and **Blob Storage** for scalable data storage.
 
  
-[![All Stats](https://github-readme-stats-axpwmfcg3.vercel.app/api?username=darkgooddack&show_icons=true&include_all_commits=true&count_private=true&hide=contribs&theme=default)](https://github.com/darkgooddack/github-readme-stats)
+[![All Stats](https://github-readme-stats-one-bice.vercel.app/api?username=darkgooddack&show_icons=true&include_all_commits=true&count_private=true&hide=contribs&theme=default)](https://github.com/darkgooddack/github-readme-stats)
