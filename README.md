@@ -6,13 +6,10 @@ Building scalable backend systems, distributed architectures, and AI-driven prod
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,fastapi,kafka,rabbitmq,gcp&theme=light" height="40" />
-</p>
-<p align="left">
   <img src="https://skillicons.dev/icons?i=kubernetes,gitlab&theme=light" height="40" />
   <img src="https://cdn.simpleicons.org/apachespark/E25A1C" height="40" />
   <img src="https://cdn.simpleicons.org/apacheairflow/017CEE" height="40" />
 </p>
-
 
 ### What I work with
 
@@ -20,7 +17,7 @@ Designing microservice architectures and asynchronous workflows. Building AI-pow
 
 ### Tech Stack
 
-**Backend:** Python, Go, FastAPI, Django REST Framework, Asyncio, SQLAlchemy, Alembic, Pydantic, Aiohttp, Celery, Taskiq, RabbitMQ, Apache Kafka, 
+**Backend:** Python, FastAPI, Django REST Framework, Asyncio, SQLAlchemy, Alembic, Pydantic, Aiohttp, Celery, Taskiq, RabbitMQ, Apache Kafka, 
 Kafka CDC, LangChain, OpenAI, PydanticAI, PyTorch, SentenceTransformers, RAG, LLMs, Recommendation Systems, Pytest, FactoryBoy,
 Grafana, Prometheus, Loki, Sentry, Logfire, LangSmith
 
